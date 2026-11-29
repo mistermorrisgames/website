@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
   <title>Mister Morris Games</title>
   <script>document.documentElement.classList.add("js")</script>
-  <meta name="description" content="Indie games by Mister Morris Games, the studio behind Haiku, the Robot. Choose a game and take a look inside.">
+  <meta name="description" content="Indie games by Mister Morris Games, the studio behind Rusty's Retirement, the idle farming sim that sits at the bottom of your screen while you work, and Haiku, the Robot. Choose a game and take a look inside.">
+  <link rel="canonical" href="https://mistermorris.games/">
   <meta name="theme-color" content="#15100c">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:image" content="https://mistermorris.games/images/share.jpg?v=11">
@@ -16,15 +17,84 @@
   <meta property="og:site_name" content="Mister Morris Games">
   <meta property="og:url" content="https://mistermorris.games/">
   <meta property="og:title" content="Mister Morris Games">
-  <meta property="og:description" content="Indie games by Mister Morris Games, the studio behind Haiku, the Robot. Choose a game and take a look inside.">
+  <meta property="og:description" content="Indie games by Mister Morris Games, the studio behind Rusty's Retirement and Haiku, the Robot. Choose a game and take a look inside.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://mistermorris.games/#studio",
+        "name": "Mister Morris Games",
+        "url": "https://mistermorris.games/",
+        "logo": "https://mistermorris.games/images/logo.svg",
+        "founder": { "@type": "Person", "name": "Jordan Morris" },
+        "sameAs": [
+          "https://store.steampowered.com/publisher/MisterMorrisGames",
+          "https://instagram.com/mister.morris.games/",
+          "https://twitter.com/MrMorrisGames",
+          "https://www.tiktok.com/@mister.morris.games",
+          "https://www.facebook.com/mister.morris.games",
+          "https://www.youtube.com/@MisterMorrisGames"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Rusty's Retirement",
+        "url": "https://store.steampowered.com/app/2666510/Rustys_Retirement/",
+        "description": "A relaxing idle farming simulator that sits at the bottom of your screen while you do other things.",
+        "genre": ["Idle game", "Farming simulator", "Desktop companion", "Desktop idle game", "Cozy game"],
+        "keywords": "desktop companion, idle farming, bottom of screen, play while working, cozy, automation",
+        "datePublished": "2024-04-26",
+        "gamePlatform": ["Windows", "macOS"],
+        "playMode": "SinglePlayer",
+        "inLanguage": ["en", "fr", "it", "de", "es", "ja", "ko", "pt-BR", "zh-Hans", "zh-Hant", "et"],
+        "author": { "@id": "https://mistermorris.games/#studio" },
+        "publisher": { "@id": "https://mistermorris.games/#studio" },
+        "trailer": { "@type": "VideoObject", "name": "Rusty's Retirement trailer", "embedUrl": "https://www.youtube.com/watch?v=_EjvV4c8on8" },
+        "sameAs": ["https://en.wikipedia.org/wiki/Rusty%27s_Retirement"]
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Haiku, the Robot",
+        "url": "https://store.steampowered.com/app/1231880/Haiku_the_Robot/",
+        "description": "A cute adventure-exploration metroidvania set in a vast interconnected world full of corrupt robots and machinery.",
+        "genre": ["Metroidvania", "Action adventure"],
+        "datePublished": "2022-04",
+        "gamePlatform": ["Windows", "Nintendo Switch"],
+        "playMode": "SinglePlayer",
+        "author": { "@id": "https://mistermorris.games/#studio" }
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Skatehouse",
+        "url": "https://store.steampowered.com/app/3153020/Skatehouse/",
+        "description": "A cosy skate shop simulator: manufacture parts, build complete boards, and grow your shop.",
+        "genre": ["Shop simulator", "Cozy game"],
+        "datePublished": "2025-08",
+        "gamePlatform": ["Windows"],
+        "playMode": "SinglePlayer",
+        "author": { "@type": "Organization", "name": "Tyler Ray Games" },
+        "publisher": { "@id": "https://mistermorris.games/#studio" }
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Pegs X Stickers",
+        "url": "https://store.steampowered.com/app/4403010/Pegs_X_Stickers/",
+        "description": "A pachinko roguelite about scoring big numbers. Build your board, pop pegs, and discover run-breaking stickers.",
+        "genre": ["Roguelite", "Pachinko"],
+        "datePublished": "2026-08",
+        "gamePlatform": ["Windows"],
+        "playMode": "SinglePlayer",
+        "author": { "@id": "https://mistermorris.games/#studio" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <noscript>
-    <p class="noscript">This shelf needs JavaScript to open the cases. You can find all my games on
-      <a href="https://store.steampowered.com/publisher/MisterMorrisGames">Steam</a>.</p>
-  </noscript>
   <main class="room" id="room">
     <header class="masthead">
       <h1 class="studio-name">
@@ -37,6 +107,97 @@
     <section class="shelf" aria-label="Games">
       <ul class="shelf-row" id="shelf-row"></ul>
     </section>
+    <div class="catalog">
+      <p class="catalog-note">This shelf needs JavaScript to open the cases, so here is everything in plain text. You can also find all my games on
+        <a href="https://store.steampowered.com/publisher/MisterMorrisGames">Steam</a>.</p>
+
+      <section class="catalog-intro" aria-labelledby="catalog-studio">
+        <h2 id="catalog-studio">About Mister Morris Games</h2>
+        <p>Mister Morris Games is the independent studio of Jordan Morris, creator of <strong>Rusty's Retirement</strong>, the idle farming sim that sits at the bottom of your screen while you work, and <strong>Haiku, the Robot</strong>, a metroidvania funded on Kickstarter. The studio also publishes Skatehouse and co-developed Pegs X Stickers.</p>
+      </section>
+
+      <article class="catalog-game" id="rustys-retirement" aria-labelledby="catalog-rusty">
+        <h2 id="catalog-rusty">Rusty's Retirement</h2>
+        <p class="catalog-meta">Idle farming sim · Released 26 April 2024 · Windows and macOS on Steam</p>
+        <p>Rusty's Retirement is a relaxing idle farming simulator that sits at the bottom of your screen while you do other things: work, study, browse, code, watch videos or play another game. It is often described as an idle Stardew Valley for your desktop, and it is widely credited with starting a wave of games that run in a strip along the bottom of the screen. Steam now has its own tag for this style of game, Desktop Companions, and Rusty's Retirement is one of the best-known games in it.</p>
+        <p>You help Rusty, a retired robot, run a small farm. Plant crops and watch Rusty water, nurture and harvest them. Turn your harvest into biofuel, sell it to the other machines, and reinvest in your farm. Deploy a team of cute little helper robots to automate planting, watering and harvesting, then upgrade them as the farm grows.</p>
+        <h3>Made for playing while you do other things</h3>
+        <ul>
+          <li><strong>Sits at the bottom of your screen.</strong> The farm runs in a thin strip, so the rest of your desktop stays free for work.</li>
+          <li><strong>Vertical mode.</strong> Build a separate farm that sits at the side of your screen instead, which suits ultrawide and multi-monitor setups.</li>
+          <li><strong>Focus Mode and zoom.</strong> Zoom out for a less distracting view, or turn on Focus Mode to slow crop production while you concentrate.</li>
+          <li><strong>Plays itself between check-ins.</strong> Your helper robots keep the farm going while you look away, so a few clicks every so often is enough.</li>
+          <li><strong>Twitch integration.</strong> Streamers and viewers can build a farm together, with viewers directing their own robot through chat commands such as !plant, !water and !harvest.</li>
+          <li><strong>Light on your computer.</strong> Minimum requirements are Windows 10, an Intel Core i3 at 3.2 GHz, 4 GB of RAM, a DirectX 9 graphics card and 256 MB of storage.</li>
+        </ul>
+        <h3>Reception</h3>
+        <p>Rusty's Retirement has sold more than 800,000 copies on Steam and holds an Overwhelmingly Positive user rating. It sold over 100,000 copies in its first week, has a Metacritic score in the "generally favorable" range, and has been covered by PC Gamer, GamesRadar, Polygon, Rock Paper Shotgun, Destructoid, Siliconera and Gamereactor, as well as Japanese outlets including Game*Spark, Dengeki Online and Denfaminicogamer. GamesRadar credited its success with helping prompt Steam's idle-themed Idler Fest in 2025. Rusty's Retirement will also take part in Steam's Desktop Companions Fest in January 2027.</p>
+        <h3>Common questions</h3>
+        <dl>
+          <dt>Can I play Rusty's Retirement while working or studying?</dt>
+          <dd>Yes. That is what it was designed for. It sits at the bottom or side of your screen and needs only occasional attention, and Focus Mode slows the farm down while you concentrate.</dd>
+          <dt>Does it need my full attention?</dt>
+          <dd>No. It is an idle game: Rusty and the helper robots carry on while you do something else. You can also play it like a normal farming game and plan your fields and decorations in detail.</dd>
+          <dt>What platforms is it on?</dt>
+          <dd>Windows and macOS, on Steam. It supports Steam Cloud saves, achievements and trading cards.</dd>
+          <dt>What languages does it support?</dt>
+          <dd>English, French, Italian, German, Spanish, Japanese, Korean, Brazilian Portuguese, Simplified Chinese, Traditional Chinese and Estonian.</dd>
+          <dt>What is a desktop companion game?</dt>
+          <dd>A game that lives on your desktop alongside your other windows, usually in a strip at the bottom or side of the screen, and keeps going while you work. Steam groups these games under the Desktop Companions tag. Rusty's Retirement is one of the games that popularised the style.</dd>
+          <dt>Is it like Stardew Valley?</dt>
+          <dd>It was inspired by Stardew Valley and by Microcivilization, a strategy game played in a thin strip of the screen. It is much more relaxed: an idle farm that grows while you get on with your day.</dd>
+        </dl>
+        <p class="catalog-links">
+          <a href="https://store.steampowered.com/app/2666510/Rustys_Retirement/">Rusty's Retirement on Steam</a> ·
+          <a href="https://www.youtube.com/watch?v=_EjvV4c8on8">Trailer</a> ·
+          <a href="https://drive.google.com/drive/folders/1BwZhVikiOkYyLZFEnuA3GFn8HyxkUzwl">Press kit</a>
+        </p>
+      </article>
+
+      <article class="catalog-game" id="haiku-the-robot" aria-labelledby="catalog-haiku">
+        <h2 id="catalog-haiku">Haiku, the Robot</h2>
+        <p class="catalog-meta">Metroidvania · Released April 2022 · Steam and Nintendo Switch</p>
+        <p>A cute adventure-exploration game set in a vast interconnected world full of corrupt robots and machinery. Explore the dying land of Arcadia, fight fierce machines, befriend quirky robots, and seek answers to the mysteries of the world around you. Haiku marked the start of my game development journey, and was made possible by its Kickstarter backers.</p>
+        <p class="catalog-links">
+          <a href="https://store.steampowered.com/app/1231880/Haiku_the_Robot/">Haiku, the Robot on Steam</a> ·
+          <a href="https://www.nintendo.com/us/store/products/haiku-the-robot-switch/">Nintendo Switch</a> ·
+          <a href="https://www.youtube.com/watch?v=j2DWMQ_USxg">Trailer</a> ·
+          <a href="https://drive.google.com/drive/u/0/folders/1ezltd_qjyBD2ajX8tuzePqtYTBOtpyQd">Press kit</a>
+        </p>
+      </article>
+
+      <article class="catalog-game" id="skatehouse" aria-labelledby="catalog-skatehouse">
+        <h2 id="catalog-skatehouse">Skatehouse</h2>
+        <p class="catalog-meta">Skate shop simulator · Released August 2025 · Steam</p>
+        <p>A small shop simulator where you manage a skate shop. Manufacture pieces, combine parts and sell complete boards. Design and customise your dream shop, upgrade your supply chain to keep shelves stocked, hire staff, sponsor local riders and boost your store rating. A cosy 4–5 hour experience, made by my brother (Tyler Ray Games) and published by Mister Morris Games.</p>
+        <p class="catalog-links">
+          <a href="https://store.steampowered.com/app/3153020/Skatehouse/">Skatehouse on Steam</a> ·
+          <a href="https://www.youtube.com/watch?v=D_62rk1QuXA">Trailer</a>
+        </p>
+      </article>
+
+      <article class="catalog-game" id="pegs-x-stickers" aria-labelledby="catalog-pxs">
+        <h2 id="catalog-pxs">Pegs X Stickers</h2>
+        <p class="catalog-meta">Pachinko roguelite · Released August 2026 · Steam</p>
+        <p>A pachinko roguelite about scoring big numbers. Build your board, pop pegs and discover run-breaking stickers. Made with my brother, who did all the art, while I did the coding; it started as a 2024 game jam project.</p>
+        <p class="catalog-links">
+          <a href="https://store.steampowered.com/app/4403010/Pegs_X_Stickers/">Pegs X Stickers on Steam</a> ·
+          <a href="https://www.youtube.com/watch?v=1fOR4j1nrZQ">Trailer</a> ·
+          <a href="https://drive.google.com/drive/folders/17EJ4EXhAb-T29ODI13tyxAvdokgQkho_">Press kit</a>
+        </p>
+      </article>
+
+      <section class="catalog-intro" aria-labelledby="catalog-next">
+        <h2 id="catalog-next">Coming soon</h2>
+        <p>We are working on something new.</p>
+        <p class="catalog-links">Follow along on
+          <a href="https://instagram.com/mister.morris.games/">Instagram</a>,
+          <a href="https://twitter.com/MrMorrisGames">X</a>,
+          <a href="https://www.tiktok.com/@mister.morris.games">TikTok</a>,
+          <a href="https://www.facebook.com/mister.morris.games">Facebook</a> and
+          <a href="https://www.youtube.com/@MisterMorrisGames">YouTube</a>.</p>
+      </section>
+    </div>
     <footer class="site-footer">
       <button type="button" class="about-link" id="about-link" aria-haspopup="dialog">About</button>
       <span class="site-footer-sep" aria-hidden="true">·</span>

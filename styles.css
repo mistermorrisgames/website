@@ -948,15 +948,27 @@ body::before {
 }
 .pager-dot[aria-current="true"]::before { background: var(--ui-ink); transform: scale(1.15); }
 .pager-dot:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; }
-.noscript {
-  max-width: 36em;
-  margin: 24px auto 0;
-  padding: 0 16px;
-  text-align: center;
-  font: 500 16px/1.5 var(--font-display);
+.js .catalog { display: none; }
+html:not(.js), html:not(.js) body { height: auto; overflow: auto; }
+html:not(.js) .room { position: relative; inset: auto; overflow: visible; min-height: 100vh; justify-content: flex-start; padding-top: 48px; }
+html:not(.js) .shelf { display: none; }
+.catalog {
+  width: 100%;
+  max-width: 40em;
+  font: 400 16px/1.6 var(--font-body);
   color: var(--ui-ink);
 }
-.noscript a { color: var(--accent); }
+.catalog a { color: var(--accent); }
+.catalog-note { text-align: center; font-family: var(--font-display); font-weight: 500; margin: 0 0 40px; }
+.catalog h2 { font: var(--title-weight) 24px/1.25 var(--font-title); margin: 0 0 6px; }
+.catalog h3 { font: 600 17px/1.3 var(--font-display); margin: 24px 0 8px; }
+.catalog p, .catalog ul, .catalog dl { margin: 0 0 12px; }
+.catalog ul { padding-left: 1.2em; }
+.catalog li { margin-bottom: 6px; }
+.catalog dt { font-weight: 600; margin-top: 12px; }
+.catalog dd { margin: 2px 0 0; }
+.catalog-meta { color: var(--accent); font-size: 14px; letter-spacing: .02em; }
+.catalog-game, .catalog-intro { padding: 0 0 32px; margin: 0 0 32px; border-bottom: 1px solid rgb(241 228 207 / .15); }
 .stage.is-short .close-btn { top: 8px; right: 8px; }
 @media (min-width: 701px) {
   .shelf-row {
